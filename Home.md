@@ -18,7 +18,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.KirisameMC:Kirisame:-SNAPSHOT")
+    compileOnly("com.github.KirisameMC:Kirisame:-SNAPSHOT")
 }
 ```
 
