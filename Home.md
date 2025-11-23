@@ -24,7 +24,6 @@ dependencies {
 
 2. Create a main class like this
 ```
-@KirisamePluginInfo(name = "ExamplePlugin", version = "1.0.0", author = "Hikari", minecraftVersion = "25w45a_unobfuscated")
 public class ExamplePlugin implements KirisamePlugin {
 
     @Override
@@ -37,5 +36,17 @@ public class ExamplePlugin implements KirisamePlugin {
     
     }
 
+}
+```
+
+3. Create a plugin info file "plugin.json" in your resources folder.
+```
+{
+  "name": "example",
+  "author": "hikari",
+  "version": "1.0.0",
+  "description": "Example Plugin",
+  "minecraftVersion": "25w45a_unobfuscated",
+  "main": "<Your Plugin what implement KirisamePlugin 's name there>(like this cn.catver.kirisame.plugins.example.ExamplePlugin)"
 }
 ```
